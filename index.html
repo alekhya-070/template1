@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title> Hospital — Compassionate Care</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 (Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+</head>
+
+<!-- Enable Scrollspy on the whole page and smooth scrolling with Bootstrap's option -->
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-smooth-scroll="true" tabindex="0">
+  <!-- NAVBAR -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <i class="fa-solid fa-flask me-2"></i>
+          Hospital
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home"><i class="fa-solid fa-house me-2"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aboutus"><i class="fa-solid fa-circle-info me-2"></i>About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services"><i class="fa-solid fa-screwdriver-wrench me-2"></i>Departments</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio"><i class="fa-solid fa-briefcase me-2"></i>Success Stories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team"><i class="fa-solid fa-people-group me-2"></i>Doctors</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing"><i class="fa-solid fa-tags me-2"></i>Appointments</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contactus"><i class="fa-solid fa-envelope me-2"></i>Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO / HOME -->
+  <header id="home" class="bg-light bg-gradient pt-1">
+    <div class="container">
+      <div class="row align-items-center min-vh-100 pt-5">
+        <div class="col-lg-7">
+          <h1 class="display-5 fw-bold">Compassionate care, advanced medicine — for your family's health</h1>
+          <p class="lead">Trusted hospital providing emergency, surgical, and specialty care with a patient‑first approach.</p>
+          <div class="d-flex gap-2">
+            <a href="#services" class="btn btn-warning"><i class="fa-solid fa-grip me-2"></i>Our departments</a>
+            <a href="#contactus" class="btn btn-outline-dark"><i class="fa-solid fa-paper-plane me-2"></i>Book appointment</a>
+          </div>
+          <div class="row mt-4 g-3">
+            <div class="col-md-4">
+              <div class="card h-100 text-center">
+                <div class="card-body">
+                  <div class="display-6 text-primary"><i class="fa-solid fa-brain"></i></div>
+                  <h5 class="card-title mt-2">Emergency Care</h5>
+                  <p class="card-text">24/7 emergency services with rapid response teams</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100 text-center">
+                <div class="card-body">
+                  <div class="display-6 text-danger"><i class="fa-solid fa-shield-halved"></i></div>
+                  <h5 class="card-title mt-2">Surgery</h5>
+                  <p class="card-text">Advanced surgical suites and experienced surgical teams</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100 text-center">
+                <div class="card-body">
+                  <div class="display-6 text-success"><i class="fa-solid fa-chart-line"></i></div>
+                  <h5 class="card-title mt-2">Diagnostics</h5>
+                  <p class="card-text">Comprehensive lab and imaging services for accurate diagnoses</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="col-lg-5 text-center">
+
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active bg-warning" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" class="bg-warning" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" class="bg-warning" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="3" class="bg-warning" aria-label="Slide 4"></button>
+
+  </div>
+
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      	<div class="card h-100 text-center">
+           <div class="card-body">
+              <div class="display-6 text-primary"><i class="fa-solid fa-brain fa-3x"></i></div>
+                  <h5 class="card-title mt-2">Emergency Care</h5>
+                  <p class="card-footer">24/7 emergency services with rapid response teams</p>
+            </div>
+         </div>
+    </div>
+    <div class="carousel-item">
+             <div class="card h-100 text-center">
+                <div class="card-body">
+                  <div class="display-6 text-danger"><i class="fa-solid fa-shield-halved fa-3x"></i></div>
+                  <h5 class="card-title mt-2">Surgery</h5>
+                  <p class="card-footer">Advanced surgical suites and experienced surgical teams</p>
+                </div>
+              </div>
+    </div>
+    <div class="carousel-item">
+             <div class="card h-100 text-center">
+                <div class="card-body">
+                  <div class="display-6 text-success"><i class="fa-solid fa-chart-line fa-3x"></i></div>
+                  <h5 class="card-title mt-2">Diagnostics</h5>
+                  <p class="card-footer">Comprehensive lab and imaging services for accurate diagnoses</p>
+                </div>
+              </div>
+    </div>
+
+    <div class="carousel-item">
+             <div class="card h-100 text-center">
+                <div class="card-body">
+                  <div class="display-6 text-danger"><i class="fa-solid fa-object-group fa-3x"></i></div>
+                  <h5 class="card-title mt-2">Rehabilitation</h5>
+                  <p class="card-footer">Physiotherapy and rehabilitation programs for recovery</p>
+                </div>
+              </div>
+    </div>
+
+  </div>
+
+
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev" aria-label="Previous">
+    <i class="fa fa-chevron-left text-dark" aria-hidden="true"></i>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next" aria-label="Next">
+    <i class="fa fa-chevron-right text-dark" aria-hidden="true"></i>
+    <span class="visually-hidden">Next</span>
+  </button>
+
+</div>
+
+
+
+<!--
+          <div class="card border-0">
+            <div class="card-body">
+              <div class="display-1 text-primary"><i class="fa-solid fa-lightbulb"></i></div>
+              <p class="text-muted">Product development company</p>
+            </div>
+          </div>
+-->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="aboutus" class="py-5">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col">
+          <h2 class="fw-semibold"><i class="fa-solid fa-circle-info me-2 text-primary"></i>About St. Mercy Hospital</h2>
+          <p class="text-muted">Comprehensive healthcare services with a focus on safety and compassion.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-primary"><i class="fa-solid fa-code"></i></div>
+              <h5 class="card-title mt-2">Cardiology</h5>
+              <p class="card-text">Comprehensive cardiac care including diagnostics and interventions.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-success"><i class="fa-solid fa-user-tie"></i></div>
+              <h5 class="card-title mt-2">Pediatrics</h5>
+              <p class="card-text">Child health services from newborn care to adolescent medicine.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-warning"><i class="fa-solid fa-box-open"></i></div>
+              <h5 class="card-title mt-2">Pharmacy</h5>
+              <p class="card-text">Onsite pharmacy with essential medicines and counseling.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-danger"><i class="fa-solid fa-robot"></i></div>
+              <h5 class="card-title mt-2">Radiology</h5>
+              <p class="card-text">State‑of‑the‑art imaging services including X‑ray, CT, and MRI.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col">
+          <ul class="list-group">
+            <li class="list-group-item"><i class="fa-solid fa-file-code me-2 text-primary"></i>Inpatient Care: Multidisciplinary services with 24/7 nursing support.</li>
+            <li class="list-group-item"><i class="fa-solid fa-lightbulb me-2 text-success"></i>Outpatient Clinics: Scheduled visits across specialties for convenient care.</li>
+            <li class="list-group-item"><i class="fa-solid fa-gears me-2 text-warning"></i>Emergency Services: Immediate treatment and triage for urgent cases.</li>
+            <li class="list-group-item"><i class="fa-solid fa-screwdriver-wrench me-2 text-danger"></i>Support Services: Pharmacy, diagnostics, and rehabilitation for full recovery.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-5 bg-body-secondary">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col">
+          <h2 class="fw-semibold"><i class="fa-solid fa-screwdriver-wrench me-2 text-primary"></i>Departments</h2>
+          <p class="text-muted">Comprehensive clinical departments offering specialist care across disciplines.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-primary"><i class="fa-solid fa-globe"></i></div>
+              <h5 class="card-title mt-2">General Medicine</h5>
+              <p class="card-text">Primary and preventive care for adults, chronic disease management.</p>
+              <a href="#aboutus" class="btn btn-outline-primary btn-sm"><i class="fa-solid fa-book-open me-2"></i>Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-success"><i class="fa-solid fa-bullhorn"></i></div>
+              <h5 class="card-title mt-2">Maternity</h5>
+              <p class="card-text">Comprehensive maternity care from prenatal to postnatal support.</p>
+              <a href="#aboutus" class="btn btn-outline-success btn-sm"><i class="fa-solid fa-book-open me-2"></i>Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-warning"><i class="fa-solid fa-diagram-project"></i></div>
+              <h5 class="card-title mt-2">Orthopedics</h5>
+              <p class="card-text">Bone and joint care, including trauma and elective surgery.</p>
+              <a href="#aboutus" class="btn btn-outline-warning btn-sm"><i class="fa-solid fa-book-open me-2"></i>Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-danger"><i class="fa-solid fa-object-group"></i></div>
+              <h5 class="card-title mt-2">Ophthalmology</h5>
+              <p class="card-text">Eye care services including surgeries and vision correction.</p>
+              <a href="#aboutus" class="btn btn-outline-danger btn-sm"><i class="fa-solid fa-book-open me-2"></i>Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-info"><i class="fa-solid fa-chart-pie"></i></div>
+              <h5 class="card-title mt-2">Pathology</h5>
+              <p class="card-text">Laboratory diagnostics supporting clinical decision making.</p>
+              <a href="#aboutus" class="btn btn-outline-info btn-sm"><i class="fa-solid fa-book-open me-2"></i>Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <div class="fs-1 text-secondary"><i class="fa-solid fa-shield-halved"></i></div>
+              <h5 class="card-title mt-2">Emergency</h5>
+              <p class="card-text">Rapid assessment and treatment for acute medical needs.</p>
+              <a href="#aboutus" class="btn btn-outline-secondary btn-sm"><i class="fa-solid fa-book-open me-2"></i>Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="py-5">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col">
+          <h2 class="fw-semibold"><i class="fa-solid fa-briefcase me-2 text-primary"></i>Success Stories</h2>
+          <p class="text-muted">Highlighting clinical achievements and patient outcomes at St. Mercy Hospital.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <!-- featured success story -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fa-solid fa-layer-group me-2 text-primary"></i>Heart Transplant Program</h5>
+              <p class="card-text">Multidisciplinary transplant team delivering successful heart transplants with excellent long‑term outcomes.</p>
+            </div>
+            <div class="card-footer bg-white">
+              <small class="text-muted"><i class="fa-solid fa-award me-2"></i>Advanced cardiac care with life‑changing results</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col">
+          <ul class="list-group">
+            <li class="list-group-item"><i class="fa-solid fa-globe me-2 text-primary"></i>Improved recovery rates through enhanced perioperative care.</li>
+            <li class="list-group-item"><i class="fa-solid fa-chart-line me-2 text-success"></i>Reduced readmissions with comprehensive follow‑up programs.</li>
+            <li class="list-group-item"><i class="fa-solid fa-diagram-project me-2 text-warning"></i>Successful minimally invasive procedures across specialties.</li>
+            <li class="list-group-item"><i class="fa-solid fa-palette me-2 text-danger"></i>Patient‑centered rehabilitation programs for faster return to daily life.</li>
+            <li class="list-group-item"><i class="fa-solid fa-database me-2 text-info"></i>Clinical research contributing to improved treatment protocols.</li>
+            <li class="list-group-item"><i class="fa-solid fa-shield-halved me-2 text-secondary"></i>Robust safety initiatives resulting in top‑tier accreditation.</li>
+            <li class="list-group-item"><i class="fa-solid fa-robot me-2 text-primary"></i>Technology‑enabled care coordination for better patient experiences.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="py-5 bg-body-secondary">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col">
+          <h2 class="fw-semibold"><i class="fa-solid fa-people-group me-2 text-primary"></i>Our Doctors</h2>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <div class="fs-1 text-primary"><i class="fa-solid fa-layer-group"></i></div>
+              <h5 class="card-title mt-2">Dr. Amelia Carter</h5>
+              <p class="card-text">Chief Medical Officer overseeing clinical services and quality care.</p>
+              <span class="badge text-bg-primary">Chief Medical Officer</span>
+            </div>
+            <div class="card-footer bg-white"><small>“Committed to patient‑centered excellence.”</small></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <div class="fs-1 text-success"><i class="fa-solid fa-database"></i></div>
+              <h5 class="card-title mt-2">Dr. Rajesh Kumar</h5>
+              <p class="card-text">Head of Surgery with expertise in minimally invasive and complex procedures.</p>
+              <span class="badge text-bg-success">Surgical Lead</span>
+            </div>
+            <div class="card-footer bg-white"><small>“Precision and compassion in every operation.”</small></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <div class="fs-1 text-warning"><i class="fa-solid fa-robot"></i></div>
+              <h5 class="card-title mt-2">Dr. Maria Gonzales</h5>
+              <p class="card-text">Director of Radiology — advanced imaging and interventional radiology services.</p>
+              <span class="badge text-bg-warning">Radiology</span>
+            </div>
+            <div class="card-footer bg-white"><small>“Accurate imaging for confident diagnoses.”</small></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <div class="fs-1 text-danger"><i class="fa-solid fa-user-shield"></i></div>
+              <h5 class="card-title mt-2">Dr. Ahmed Hassan</h5>
+              <p class="card-text">Head of Emergency Medicine — rapid response and acute care specialist.</p>
+              <span class="badge text-bg-danger">Emergency Lead</span>
+            </div>
+            <div class="card-footer bg-white"><small>“Always ready for urgent care.”</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING / FAQ -->
+  <section id="pricing" class="py-5">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col">
+          <h2 class="fw-semibold"><i class="fa-solid fa-tags me-2 text-primary"></i>Appointments & FAQs</h2>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fa-solid fa-seedling me-2 text-success"></i>Outpatient</h5>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item"><i class="fa-solid fa-check me-2 text-success"></i>Consultation with specialists</li>
+                <li class="list-group-item"><i class="fa-solid fa-check me-2 text-success"></i>Basic diagnostics</li>
+                <li class="list-group-item"><i class="fa-solid fa-check me-2 text-success"></i>Follow‑up care</li>
+              </ul>
+            </div>
+            <div class="card-footer bg-white"><a href="#contactus" class="btn btn-success w-100"><i class="fa-solid fa-cart-shopping me-2"></i>Choose plan</a></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-primary">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fa-solid fa-star me-2 text-primary"></i>Inpatient</h5>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item"><i class="fa-solid fa-check me-2 text-primary"></i>Private rooms and nursing care</li>
+                <li class="list-group-item"><i class="fa-solid fa-check me-2 text-primary"></i>Specialist consultations</li>
+                <li class="list-group-item"><i class="fa-solid fa-check me-2 text-primary"></i>Post‑operative care</li>
+              </ul>
+            </div>
+            <div class="card-footer bg-white"><a href="#contactus" class="btn btn-primary w-100"><i class="fa-solid fa-cart-shopping me-2"></i>Choose plan</a></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fa-solid fa-crown me-2 text-warning"></i>Premium Care</h5>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item"><i class="fa-solid fa-check me-2 text-warning"></i>Comprehensive care packages</li>
+                <li class="list-group-item"><i class="fa-solid fa-check me-2 text-warning"></i>Dedicated care coordinator</li>
+                <li class="list-group-item"><i class="fa-solid fa-check me-2 text-warning"></i>24/7 concierge services</li>
+              </ul>
+            </div>
+            <div class="card-footer bg-white"><a href="#contactus" class="btn btn-warning w-100"><i class="fa-solid fa-cart-shopping me-2"></i>Choose plan</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-5">
+        <div class="col-lg-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fa-brands fa-youtube me-2 text-danger"></i>Hospital Tour</h5>
+              <p class="card-text">Take a virtual tour of our facilities and key departments.</p>
+              <a class="btn btn-outline-danger" href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID" target="_blank"><i class="fa-brands fa-youtube me-2"></i>Play tour</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="accordion" id="faq">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q1">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="true" aria-controls="a1">
+                  <i class="fa-solid fa-file-code me-2 text-primary"></i>1. What are your visiting hours?
+                </button>
+              </h2>
+              <div id="a1" class="accordion-collapse collapse show" aria-labelledby="q1" data-bs-parent="#faq">
+                <div class="accordion-body">
+                  Visiting hours are typically 8:00 AM to 8:00 PM for general wards; ICU visits are restricted per policy.
+                  <a class="link-primary" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>Learn more</a>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="false" aria-controls="a2">
+                  <i class="fa-brands fa-bootstrap me-2 text-primary"></i>2. What insurance do you accept?
+                </button>
+              </h2>
+              <div id="a2" class="accordion-collapse collapse" aria-labelledby="q2" data-bs-parent="#faq">
+                <div class="accordion-body">
+                  We accept most major private insurers and government schemes; please contact billing for details.
+                  <a class="link-primary" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>Learn more</a>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3" aria-expanded="false" aria-controls="a3">
+                  <i class="fa-solid fa-brush me-2 text-info"></i>3. When should I go to the emergency?
+                </button>
+              </h2>
+              <div id="a3" class="accordion-collapse collapse" aria-labelledby="q3" data-bs-parent="#faq">
+                <div class="accordion-body">
+                  Go to the emergency for chest pain, severe bleeding, difficulty breathing, or sudden severe symptoms.
+                  <a class="link-primary" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>Learn more</a>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q4">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a4" aria-expanded="false" aria-controls="a4">
+                  <i class="fa-solid fa-file-code me-2 text-secondary"></i>4. What COVID‑19 precautions are in place?
+                </button>
+              </h2>
+              <div id="a4" class="accordion-collapse collapse" aria-labelledby="q4" data-bs-parent="#faq">
+                <div class="accordion-body">
+                  We follow infection control protocols including masking, screening, and vaccination requirements where applicable.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contactus" class="py-5 bg-body-secondary">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col">
+          <h2 class="fw-semibold"><i class="fa-solid fa-envelope me-2 text-primary"></i>Contact us</h2>
+          <h5 class="text-muted">Reach our patient services team to book appointments or ask questions.</h5>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card h-100">
+            <div class="card-body alert alert-info">
+              <h5 class="card-title"><i class="fa-solid fa-calendar-check me-2 text-success"></i>Book an appointment</h5>
+              <form>
+                <div class="mb-3" role="alert"" >
+                  <label class="form-label" for="name"><i class="fa-solid fa-user me-2"></i>Name</label>
+                  <input id="name" type="text" class="form-control" placeholder="Full name" />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="email"><i class="fa-solid fa-at me-2"></i>Email</label>
+                  <input id="email" type="email" class="form-control" placeholder="name@example.com" />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="contact"><i class="fa-solid fa-phone me-2"></i>Contact</label>
+                  <input id="contact" type="tel" class="form-control" placeholder="Phone number" />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="comments"><i class="fa-solid fa-comment-dots me-2"></i>Comments</label>
+                  <textarea id="comments" class="form-control" rows="4" placeholder="Reason for visit or brief symptoms..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane me-2"></i>Request Appointment</button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fa-solid fa-location-dot me-2 text-danger"></i>Map location</h5>
+              <div >
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1661.9389898417535!2d78.60010645296046!3d17.45933427054388!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9d00718f22a9%3A0x50b212ad169694d5!2sGanti%20Home!5e1!3m2!1sen!2sin!4v1766290392082!5m2!1sen!2sin" width="510" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="googlemaplocation"></iframe>
+
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  
+<!-- FOOTER (Bootstrap-only) -->
+<footer class="bg-light border-top border-secondary">
+
+  <div class="container py-4">
+    <div class="row g-4">
+
+      <!-- Products -->
+      <div class="col-md-3">
+        <h5 class="text-primary-emphasis d-flex align-items-center">
+          <i class="fa-solid fa-boxes-stacked me-2 text-primary"></i> Services
+        </h5>
+
+        <ul class="list-unstyled p-3 rounded-3 shadow-sm bg-primary-subtle">
+          <li class="mb-2">
+            <i class="fa-brands fa-html5 me-2 text-danger"></i> Outpatient
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-css3-alt me-2 text-primary"></i> Inpatient
+          </li>
+          <li class="mb-2">
+            <i class="fa-brands fa-square-js me-2 text-warning"></i> Surgery
+          </li>
+          <li class="mb-0">
+            <i class="fa-solid fa-code me-2 text-success"></i> Diagnostics
+          </li>
+        </ul>
+      </div>
+
+      <!-- Useful Links -->
+      <div class="col-md-6">
+        <h5 class="text-info-emphasis d-flex align-items-center">
+          <i class="fa-solid fa-link me-2 text-info"></i> Useful Links
+        </h5>
+
+        <ul class="list-unstyled p-3 rounded-3 shadow-sm bg-info-subtle">
+            <li class="mb-2">
+              <i class="fa-solid fa-circle me-2"></i> About us
+            </li>
+            <li class="mb-2">
+              <i class="fa-solid fa-screwdriver-wrench me-2"></i> Departments
+            </li>
+            <li class="mb-2">
+              <i class="fa-solid fa-briefcase me-2"></i> Success Stories
+            </li>
+            <li class="mb-2">
+              <i class="fa-solid fa-people-group me-2"></i> Doctors
+            </li>
+          <li class="mb-2">
+            <a href="#home" class="btn bg-secondary btn-sm btn-outline-light ms-2">
+		<i class="fa-solid fa-arrow-right me-2"></i>Request for demo
+	    </a>
+          </li>
+
+
+        </ul> 
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-3">
+        <h5 class="text-success-emphasis d-flex align-items-center">
+          <i class="fa-solid fa-address-card me-2 text-success"></i> Contact
+        </h5>
+
+        <ul class="list-unstyled p-3 rounded-3 shadow-sm bg-success-subtle">
+          <li class="mb-2 d-flex align-items-center">
+            <i class="fa-solid fa-envelope me-2 text-success"></i>
+            <b>info@stmercyhospital.org</b>
+          </li>
+          <li class="mb-0 d-flex align-items-center">
+            <i class="fa-solid fa-phone me-2 text-success"></i>
+            <span class="text-success-emphasis">+1 (555) 123-4567</span>
+          </li>
+        </ul>
+
+
+       <p class="mt-3 mb-0 text-body-secondary">
+          © St. Mercy Hospital. All rights reserved.
+        </p>
+
+          <p class="mb-2 text-end">
+            <a href="#home" class="btn bg-warning btn-sm btn-outline-light ms-2">
+		<i class="fa-solid fa-arrow-up me-2"></i>Top
+	    </a>
+          </p>
+
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const navMenu = document.getElementById('navMenu');
+  document.querySelectorAll('.navbar-nav .nav-link, .dropdown-menu .dropdown-item')
+    .forEach(el => el.addEventListener('click', () => {
+      (bootstrap.Collapse.getInstance(navMenu) || new bootstrap.Collapse(navMenu, { toggle: false })).hide();
+    }));
+});
+</script>
+
+
+
+</body>
+</html>
